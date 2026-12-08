@@ -1,0 +1,129 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: #101820;
+    color: #e0e0e0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+h1 {
+    color: #36d17c;
+    letter-spacing: 3px;
+}
+
+.status {
+    padding: 10px 15px;
+    background-color: #333;
+    border-radius: 6px;
+}
+
+.radar-container {
+    max-width: 850px;
+    margin: 20px auto;
+    background-color: #07130e;
+    border: 1px solid #28543b;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#radarPlot {
+    width: 100%;
+    height: 650px;
+}
+
+.information {
+    max-width: 850px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #1b2932;
+    border-radius: 10px;
+}
+
+.information h2 {
+    color: #36d17c;
+}
+
+.information p {
+    font-size: 16px;
+}
+
+
+.controls {
+    max-width: 850px;
+    margin: 20px auto;
+    padding: 20px;
+
+    background-color: #1b2932;
+    border-radius: 10px;
+}
+
+.controls h2 {
+    color: #36d17c;
+}
+
+#radarConfigForm {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.control-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.control-group label {
+    color: #ccc;
+}
+
+.control-group input {
+    padding: 10px;
+    border: 1px solid #28543b;
+    border-radius: 5px;
+
+    background-color: #101820;
+    color: white;
+    font-size: 16px;
+}
+
+.controls button {
+    grid-column: 1 / -1;
+
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+
+    background-color: #176b39;
+    color: white;
+
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.controls button:hover {
+    background-color: #218c4c;
+}
+
+#configStatus {
+    color: #36d17c;
+}
+
+@media (max-width: 600px) {
+    #radarConfigForm {
+        grid-template-columns: 1fr;
+    }
+}
